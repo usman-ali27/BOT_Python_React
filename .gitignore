@@ -4,8 +4,8 @@ dist/
 coverage/
 .DS_Store
 *.log
-.env*
 !.env.example
 .venv
 __pycache__/
 venv/
+config.bat
